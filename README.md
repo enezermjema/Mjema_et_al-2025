@@ -1,6 +1,6 @@
 # Molecular and phenotypic footprints of climate in native _Arabidopsis thaliana_
 
-## Updated scripts, all resulting outputs and any updated information will be provided here [Mjema et al., 2026](https://zenodo.org/records/23816872)
+## Updated scripts, all resulting outputs and any updated information are provided here [Mjema et al., 2026](https://zenodo.org/records/23816872)
 
 ## Table of Contents
 
